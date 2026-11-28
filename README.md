@@ -42,6 +42,7 @@ To create the solid model from given drawing and section the solid model
 ![image](https://user-images.githubusercontent.com/113594316/199409656-c021c100-857a-4ae4-9752-9ae59465c9c2.png)
 
 ## OUTPUT:
+<img width="1600" height="872" alt="ex 4 2 edm" src="https://github.com/user-attachments/assets/242a8875-6671-4557-a304-9520db41ced3" />
 
 
 ## RESULT:
